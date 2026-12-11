@@ -1,0 +1,2060 @@
+[
+ {
+  "key": "ataE_12087",
+  "tipo": "ext",
+  "num": 18,
+  "sl": 1,
+  "titulo": "Ata da 18ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-18a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-18a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": null,
+  "presentes": [],
+  "ausentes": [],
+  "status": "sem_sessao"
+ },
+ {
+  "key": "ataE_12091",
+  "tipo": "ext",
+  "num": 19,
+  "sl": 1,
+  "titulo": "Ata da 19ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-19a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-19a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": null,
+  "presentes": [],
+  "ausentes": [],
+  "status": "sem_sessao"
+ },
+ {
+  "key": "ataE_12094",
+  "tipo": "ext",
+  "num": 20,
+  "sl": 1,
+  "titulo": "Ata da 20ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-20a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-20a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-10-15",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_12097",
+  "tipo": "ext",
+  "num": 21,
+  "sl": 1,
+  "titulo": "Ata da 21ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-21a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-21a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-10-15",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_12100",
+  "tipo": "ext",
+  "num": 22,
+  "sl": 1,
+  "titulo": "Ata da 22ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-22a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-22a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": null,
+  "presentes": [],
+  "ausentes": [],
+  "status": "sem_sessao"
+ },
+ {
+  "key": "ataE_12103",
+  "tipo": "ext",
+  "num": 23,
+  "sl": 1,
+  "titulo": "Ata da 23ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-23a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-23a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-11-13",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12106",
+  "tipo": "ext",
+  "num": 24,
+  "sl": 1,
+  "titulo": "Ata da 24ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-24a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-24a-SESSAO-EXTRAODINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-11-13",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12285",
+  "tipo": "ext",
+  "num": 25,
+  "sl": 1,
+  "titulo": "Ata da 25ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-25a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-25a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-11-13",
+  "data": "2025-11-13",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12288",
+  "tipo": "ext",
+  "num": 26,
+  "sl": 1,
+  "titulo": "Ata da 26ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-26a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-26a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-11-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "jose"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: jose paulo junio silva"
+ },
+ {
+  "key": "ataE_12291",
+  "tipo": "ext",
+  "num": 27,
+  "sl": 1,
+  "titulo": "Ata da 27ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-27a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-27a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-12-08",
+  "data": "2025-12-08",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_12294",
+  "tipo": "ext",
+  "num": 28,
+  "sl": 1,
+  "titulo": "Ata da 28ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-28a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-28a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-12-15",
+  "data": "2025-12-15",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva "
+ },
+ {
+  "key": "ataE_12297",
+  "tipo": "ext",
+  "num": 29,
+  "sl": 1,
+  "titulo": "Ata da 29ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-29a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-29a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-12-15",
+  "data": "2025-12-15",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12300",
+  "tipo": "ext",
+  "num": 30,
+  "sl": 1,
+  "titulo": "Ata da 30ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-30a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-30a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-12-15",
+  "data": "2025-12-15",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12304",
+  "tipo": "ext",
+  "num": 1,
+  "sl": 2,
+  "titulo": "Ata da 01ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-01a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-1a-Sessao-Extraodinaria.pdf",
+  "pub": "2026-03-22",
+  "data": "2026-01-22",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_12307",
+  "tipo": "ext",
+  "num": 2,
+  "sl": 2,
+  "titulo": "Ata da 02ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-02a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-2a-Sessao-Extraodinaria.pdf",
+  "pub": "2026-01-22",
+  "data": "2026-02-28",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "joao",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: rodrigo silverio alves de souza e joao vitor dos santos "
+ },
+ {
+  "key": "ataE_13132",
+  "tipo": "ext",
+  "num": 3,
+  "sl": 2,
+  "titulo": "Ata da 03ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-03a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/03/Ata-da-3a-sessao-Extraordinaria.pdf",
+  "pub": "2026-03-23",
+  "data": "2026-02-28",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "joao",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: rodrigo silverio alves de souza e joao vitor dos santos "
+ },
+ {
+  "key": "ataE_13135",
+  "tipo": "ext",
+  "num": 4,
+  "sl": 2,
+  "titulo": "Ata da 04ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-04a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/03/Ata-da-4a-Sessao-Extraordinaria-2026.pdf",
+  "pub": "2026-03-23",
+  "data": "2026-03-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_14219",
+  "tipo": "ext",
+  "num": 9,
+  "sl": 2,
+  "titulo": "Ata da 09ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-09a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-9a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-04-08",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva"
+ },
+ {
+  "key": "ataE_14222",
+  "tipo": "ext",
+  "num": 10,
+  "sl": 2,
+  "titulo": "Ata da 10ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-10a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-10a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-04-15",
+  "presentes": [
+   "nene",
+   "neia",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "henrique",
+   "joao"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: alan edson da silva, henrique garcia de alencar e joao vitor dos santos"
+ },
+ {
+  "key": "ataE_14246",
+  "tipo": "ext",
+  "num": 11,
+  "sl": 2,
+  "titulo": "Ata da 11ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-11a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-11a-Sessao-Extraordinaria-assinada.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-05-20",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "alan",
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: eder fernando e alan edson da silva"
+ },
+ {
+  "key": "ataE_14616",
+  "tipo": "ext",
+  "num": 12,
+  "sl": 2,
+  "titulo": "Ata da 12ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-12a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/Ata-da-12a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-05-20",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "alan",
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: eder fernando e alan edson da silva"
+ },
+ {
+  "key": "ataE_14619",
+  "tipo": "ext",
+  "num": 13,
+  "sl": 2,
+  "titulo": "Ata da 13ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-13a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/ATA-DA-13a-SESSAO-EXTRAORDINARIA.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-06-03",
+  "presentes": [
+   "nene",
+   "neia",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "henrique",
+   "joao",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes os srs vereadores rodrigo silverio alves de souza, henrique garcia de alencar, joao vitor dos santos e alan edson da silva"
+ },
+ {
+  "key": "ataE_15694",
+  "tipo": "ext",
+  "num": 14,
+  "sl": 2,
+  "titulo": "Ata da 14ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-14a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-14a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-06-17",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: alan edson da silva e rodrigo silverio alves de souza "
+ },
+ {
+  "key": "ataE_15697",
+  "tipo": "ext",
+  "num": 15,
+  "sl": 2,
+  "titulo": "Ata da 15ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-15a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-15a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-06-17",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: alan edson da silva e rodrigo silverio alves de souza"
+ },
+ {
+  "key": "ataE_15700",
+  "tipo": "ext",
+  "num": 16,
+  "sl": 2,
+  "titulo": "Ata da 16ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-16a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-16a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": null,
+  "presentes": [],
+  "ausentes": [],
+  "status": "sem_sessao"
+ },
+ {
+  "key": "ataE_15703",
+  "tipo": "ext",
+  "num": 17,
+  "sl": 2,
+  "titulo": "Ata da 17ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-17a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-17a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-07-02",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "jose"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: alan edson da silva e jose paulo junio silva"
+ },
+ {
+  "key": "ataE_15706",
+  "tipo": "ext",
+  "num": 18,
+  "sl": 2,
+  "titulo": "Ata da 18ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-18a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-18a-Sessao-Extraordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-07-15",
+  "presentes": [
+   "nene",
+   "henrique",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: claudincia santos de paula, alan edson da silva, jose paulo junio silva, joao vitor dos santos e luciana arantes mendes marcon"
+ },
+ {
+  "key": "ataE_15710",
+  "tipo": "ext",
+  "num": 19,
+  "sl": 2,
+  "titulo": "Ata da 19ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-19a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-19a-SESSAO-EXTRAORDINARIA.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-08-19",
+  "presentes": [
+   "nene",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "neia",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: alan edson da silva, rodrigo silverio alves de souza e ctaudineia santos de paula"
+ },
+ {
+  "key": "ataE_15713",
+  "tipo": "ext",
+  "num": 202,
+  "sl": 2,
+  "titulo": "Ata da 20ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-20a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-20a-SESSAO-EXTRAORDINARIA.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-09-02",
+  "presentes": [
+   "nene",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: alan edson da silva, rodrigo suverio alves de souza"
+ },
+ {
+  "key": "ataE_15716",
+  "tipo": "ext",
+  "num": 218,
+  "sl": 2,
+  "titulo": "Ata da 21ª Sessão Extraordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-21a-sessao-extraordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-21a-SESSAO-EXTRAORDINARIA.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-11-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes: henrique garcia de alencar e rodrigo silverio alves de souza"
+ },
+ {
+  "key": "ataE_9847",
+  "tipo": "ext",
+  "num": 1,
+  "sl": 1,
+  "titulo": "Ata da 1ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-1a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-01a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-01-22",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9850",
+  "tipo": "ext",
+  "num": 2,
+  "sl": 1,
+  "titulo": "Ata da 2ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-2a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-02a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-01-22",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9853",
+  "tipo": "ext",
+  "num": 3,
+  "sl": 1,
+  "titulo": "Ata da 3ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-3a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-03a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-02-21",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: eder fernando"
+ },
+ {
+  "key": "ataE_9856",
+  "tipo": "ext",
+  "num": 4,
+  "sl": 1,
+  "titulo": "Ata da 4ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-4a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-04a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-03-13",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "jose"
+  ],
+  "status": "incompleto",
+  "nd": [
+   "eder"
+  ],
+  "aus_txt": "ausente: jose paulo junio silva."
+ },
+ {
+  "key": "ataE_9859",
+  "tipo": "ext",
+  "num": 5,
+  "sl": 1,
+  "titulo": "Ata da 5ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-5a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-05a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-03-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: eder fernando santos"
+ },
+ {
+  "key": "ataE_9862",
+  "tipo": "ext",
+  "num": 6,
+  "sl": 1,
+  "titulo": "Ata da 6ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-6a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-06a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-04-08",
+  "presentes": [
+   "nene",
+   "henrique",
+   "joao",
+   "jose",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "alan",
+   "neia",
+   "luciana"
+  ],
+  "status": "ok",
+  "nota": [
+   "eder:presente_pela_chamada"
+  ],
+  "aus_txt": "ausentes os vereadores: claudineia santos de paula, alan edson da silva e luciana arantes mendes marcon"
+ },
+ {
+  "key": "ataE_9865",
+  "tipo": "ext",
+  "num": 7,
+  "sl": 1,
+  "titulo": "Ata da 7ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-7a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-07a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-04-24",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique",
+   "rodrigo"
+  ],
+  "status": "ok",
+  "nota": [
+   "eder:presente_pela_chamada"
+  ],
+  "aus_txt": "ausentes os vereadores: henrique garcia de alencar e rodrigo silverio alves de souza"
+ },
+ {
+  "key": "ataE_9868",
+  "tipo": "ext",
+  "num": 8,
+  "sl": 1,
+  "titulo": "Ata da 8ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-8a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-08a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-05-07",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente : henrique garcia de alencar "
+ },
+ {
+  "key": "ataE_9871",
+  "tipo": "ext",
+  "num": 9,
+  "sl": 1,
+  "titulo": "Ata da 9ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-9a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-09a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-05-07",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente : henrique garcia de alencar"
+ },
+ {
+  "key": "ataE_9874",
+  "tipo": "ext",
+  "num": 10,
+  "sl": 1,
+  "titulo": "Ata da 10ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-10a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-10-Sessao-Extraordinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-05-21",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9877",
+  "tipo": "ext",
+  "num": 11,
+  "sl": 1,
+  "titulo": "Ata da 11ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-11a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-11a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9880",
+  "tipo": "ext",
+  "num": 12,
+  "sl": 1,
+  "titulo": "Ata da 12ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da12a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-12a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9883",
+  "tipo": "ext",
+  "num": 13,
+  "sl": 1,
+  "titulo": "Ata da 13ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da13a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-13a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9886",
+  "tipo": "ext",
+  "num": 14,
+  "sl": 1,
+  "titulo": "Ata da 14ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da14a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-14a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-28",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique",
+   "jose"
+  ],
+  "status": "ok",
+  "aus_txt": "ausentes os vereadores: jose paulo junio silva e henrique garcia de alencar"
+ },
+ {
+  "key": "ataE_9889",
+  "tipo": "ext",
+  "num": 15,
+  "sl": 1,
+  "titulo": "Ata da 15ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da15a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-15a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-07-21",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9892",
+  "tipo": "ext",
+  "num": 16,
+  "sl": 1,
+  "titulo": "Ata da 16ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da16a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-16a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-08-20",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataE_9895",
+  "tipo": "ext",
+  "num": 17,
+  "sl": 1,
+  "titulo": "Ata da 17ª Sessão Extraordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da17a-sessao-extraordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-17a-Sessao-Extraodinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-08-20",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_11089",
+  "tipo": "ord",
+  "num": 12,
+  "sl": 1,
+  "titulo": "Ata da 12ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-12a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/10/Ata-da-12a-Sessao-odinaria.pdf",
+  "pub": "2025-09-17",
+  "data": "2025-09-03",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_12075",
+  "tipo": "ord",
+  "num": 13,
+  "sl": 1,
+  "titulo": "Ata da 13ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-13a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-13a-SESSAO-ORDINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-09-17",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_12078",
+  "tipo": "ord",
+  "num": 14,
+  "sl": 1,
+  "titulo": "Ata da 14ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-14a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-14a-SESSAO-ORDINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-10-01",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_12081",
+  "tipo": "ord",
+  "num": 15,
+  "sl": 1,
+  "titulo": "Ata da 15ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-15a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-15a-SESSAO-ORDINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-10-15",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_12084",
+  "tipo": "ord",
+  "num": 16,
+  "sl": 1,
+  "titulo": "Ata da 16ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-16a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/11/ATA-DA-16a-SESSAO-ORDINARIA.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-11-05",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_12278",
+  "tipo": "ord",
+  "num": 17,
+  "sl": 1,
+  "titulo": "Ata da 17ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-17a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatur/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-17a-Sessao-odinaria.pdf",
+  "pub": "2025-11-19",
+  "data": "2025-11-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "jose"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: jose paulo junio silva"
+ },
+ {
+  "key": "ataO_12282",
+  "tipo": "ord",
+  "num": 18,
+  "sl": 1,
+  "titulo": "Ata da 18ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-18a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/02/Ata-da-18a-Sessao-odinaria.pdf",
+  "pub": "2025-12-03",
+  "data": "2025-12-03",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_13148",
+  "tipo": "ord",
+  "num": 1,
+  "sl": 2,
+  "titulo": "Ata da 1ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-1a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/03/Ata-da-1a-Sessao-Ordinaria-Assinada.pdf",
+  "pub": "2026-03-23",
+  "data": "2026-02-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "joao"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: joao vitor dos santos"
+ },
+ {
+  "key": "ataO_13151",
+  "tipo": "ord",
+  "num": 2,
+  "sl": 2,
+  "titulo": "Ata da 2ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-2a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/03/Ata-da-2a-Sessao-Ordinaria-Assinada.pdf",
+  "pub": "2026-03-23",
+  "data": "2026-03-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_14225",
+  "tipo": "ord",
+  "num": 3,
+  "sl": 2,
+  "titulo": "Ata da 3ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-3a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-3a-Sessao-Ordinaria.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-03-18",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_14228",
+  "tipo": "ord",
+  "num": 4,
+  "sl": 2,
+  "titulo": "Ata da 4ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-4a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-4a-Sessao-Ordinaria.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-04-01",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_14231",
+  "tipo": "ord",
+  "num": 5,
+  "sl": 2,
+  "titulo": "Ata da 5ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-5a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/05/Ata-da-5a-Sessao-Ordinaria.pdf",
+  "pub": "2026-05-21",
+  "data": "2026-04-15",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_14622",
+  "tipo": "ord",
+  "num": 6,
+  "sl": 2,
+  "titulo": "Ata da 6ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-6a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/Ata-da-6a-Sessao-Ordinaria.assinada.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-05-06",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_14625",
+  "tipo": "ord",
+  "num": 7,
+  "sl": 2,
+  "titulo": "Ata da 7ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-7a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/Ata-da-7a-Sessao-Ordinaria.assinada.LDO_.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-05-20",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: eder fernando flavendo quorum regimental, e sob a protecao de deus e a intercessao de nossa senhora das dores, padroeira de jambciro, o senhor presiden"
+ },
+ {
+  "key": "ataO_14628",
+  "tipo": "ord",
+  "num": 8,
+  "sl": 2,
+  "titulo": "Ata da 8ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-8a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/Ata-da-8a-Sessao-Ordinaria.assinada.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-06-03",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: henrique garcia de alencar"
+ },
+ {
+  "key": "ataO_14631",
+  "tipo": "ord",
+  "num": 9,
+  "sl": 2,
+  "titulo": "Ata da 9ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-9a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/06/Ata-da-9a-Sessao-Ordinaria.pdf",
+  "pub": "2026-06-30",
+  "data": "2026-06-17",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_15633",
+  "tipo": "ord",
+  "num": 10,
+  "sl": 2,
+  "titulo": "Ata da 10ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-10a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-10a-Sessao-Ordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-08-05",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_15636",
+  "tipo": "ord",
+  "num": 11,
+  "sl": 2,
+  "titulo": "Ata da 11ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-11a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/Ata-da-11a-Sessao-Ordinaria.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-08-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "neia"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: claudineia santos de paula"
+ },
+ {
+  "key": "ataO_15639",
+  "tipo": "ord",
+  "num": 12,
+  "sl": 2,
+  "titulo": "Ata da 12ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-12a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-12a-SESSAO-ORDINARIA-2.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-09-02",
+  "presentes": [
+   "nene",
+   "alan",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "neia"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: claudineia santos de paula"
+ },
+ {
+  "key": "ataO_15642",
+  "tipo": "ord",
+  "num": 13,
+  "sl": 2,
+  "titulo": "Ata da 13ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-13a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-13a-SESSAO-ORDINARIA-.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-09-16",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_15645",
+  "tipo": "ord",
+  "num": 14,
+  "sl": 2,
+  "titulo": "Ata da 14ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-14a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-14a-SESSAO-ORDINARIA-.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-10-07",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_15648",
+  "tipo": "ord",
+  "num": 15,
+  "sl": 2,
+  "titulo": "Ata da 15ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-15a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-15a-SESSAO-ORDINARIA-.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-10-21",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_15651",
+  "tipo": "ord",
+  "num": 16,
+  "sl": 2,
+  "titulo": "Ata da 16ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-16a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-16a-SESSAO-ORDINARIA-.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-11-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: henrique garcia de alencar "
+ },
+ {
+  "key": "ataO_15719",
+  "tipo": "ord",
+  "num": 17,
+  "sl": 2,
+  "titulo": "Ata da 17ª Sessão ordinária da 2ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-17a-sessao-ordinaria-da-2a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2026/12/ATA-DA-17a-SESSAO-ORDINARIA.pdf",
+  "pub": "2026-12-08",
+  "data": "2026-11-18",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: eder e ernando, a guara secretaria a sessao, o qual "
+ },
+ {
+  "key": "ataO_9814",
+  "tipo": "ord",
+  "num": 1,
+  "sl": 1,
+  "titulo": "Ata da 1ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-1a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-01a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-02-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_9817",
+  "tipo": "ord",
+  "num": 2,
+  "sl": 1,
+  "titulo": "Ata da 2ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-2a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-02a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-03-06",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_9820",
+  "tipo": "ord",
+  "num": 3,
+  "sl": 1,
+  "titulo": "Ata da 3ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-3a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-03a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-03-19",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo"
+  ],
+  "ausentes": [
+   "eder"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: eder fernando santos"
+ },
+ {
+  "key": "ataO_9823",
+  "tipo": "ord",
+  "num": 11,
+  "sl": 1,
+  "titulo": "Ata da 4ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-4a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-04a-Sessao-odinaria.doc.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-08-20",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "luciana"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: luciana arantes mendes marcon"
+ },
+ {
+  "key": "ataO_9826",
+  "tipo": "ord",
+  "num": 5,
+  "sl": 1,
+  "titulo": "Ata da 5ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-5a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-05a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-04-16",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_9829",
+  "tipo": "ord",
+  "num": 6,
+  "sl": 1,
+  "titulo": "Ata da 6ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-6a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-06a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-05-07",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "henrique"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: henrique garcia de alencar"
+ },
+ {
+  "key": "ataO_9832",
+  "tipo": "ord",
+  "num": 7,
+  "sl": 1,
+  "titulo": "Ata da 7ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-7a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-07a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-05-21",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_9835",
+  "tipo": "ord",
+  "num": 8,
+  "sl": 1,
+  "titulo": "Ata da 8ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-8a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-08a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-04",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "luciana",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [],
+  "status": "ok",
+  "aus_txt": ""
+ },
+ {
+  "key": "ataO_9838",
+  "tipo": "ord",
+  "num": 9,
+  "sl": 1,
+  "titulo": "Ata da 9ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-9a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-09a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-06-18",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "luciana"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: luciana arantes mendes marcon"
+ },
+ {
+  "key": "ataO_9841",
+  "tipo": "ord",
+  "num": 10,
+  "sl": 1,
+  "titulo": "Ata da 10ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-10a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-10a-Sessao-odinaria-Copia.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-08-06",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "luciana"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: luciana arantes mendes marcon"
+ },
+ {
+  "key": "ataO_9844",
+  "tipo": "ord",
+  "num": 11,
+  "sl": 1,
+  "titulo": "Ata da 11ª Sessão ordinária da 1ª Sessão Legislativa da 36ª Legislatura",
+  "link": "https://camarajambeiro.sp.gov.br/ata-da-11a-sessao-ordinaria-da-1a-sessao-legislativa-da-36a-legislatura/",
+  "pdf": "https://camarajambeiro.sp.gov.br/wp-content/uploads/2025/09/Ata-da-11a-Sessao-odinaria.pdf",
+  "pub": "2025-09-08",
+  "data": "2025-08-20",
+  "presentes": [
+   "nene",
+   "alan",
+   "neia",
+   "henrique",
+   "joao",
+   "jose",
+   "rodrigo",
+   "eder"
+  ],
+  "ausentes": [
+   "luciana"
+  ],
+  "status": "ok",
+  "aus_txt": "ausente: luciana arantes mendes marcon"
+ }
+]

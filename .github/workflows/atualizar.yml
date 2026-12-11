@@ -1,0 +1,65 @@
+name: Atualizar Radar Jambeiro
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # todo dia às 03:17 (horário de Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/index.html", ".github/workflows/atualizar.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  coletar-e-publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ferramentas de leitura de PDF
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-por
+
+      - name: Guardar a última versão boa
+        run: cp site/dados.json /tmp/dados_anterior.json
+
+      - name: Coletar e processar
+        id: coleta
+        continue-on-error: true
+        run: |
+          python scripts/fetch.py
+          python scripts/props.py
+          python scripts/atas.py
+          python scripts/props_parse.py
+          python scripts/build_data.py
+          python scripts/validate.py /tmp/dados_anterior.json site/dados.json
+
+      - name: Coleta rejeitada, voltar para a última versão boa
+        if: steps.coleta.outcome == 'failure'
+        run: |
+          cp /tmp/dados_anterior.json site/dados.json
+          git checkout -- raw || true
+          echo "::warning::Coleta rejeitada pela validação. O site segue com a última versão boa."
+
+      - name: Salvar dados novos no repositório
+        run: |
+          git config user.name "radar-jambeiro-bot"
+          git config user.email "radar-jambeiro-bot@users.noreply.github.com"
+          git add -A raw site
+          if git diff --cached --quiet; then echo "sem novidade"; else git commit -m "Atualização automática dos dados"; git push; fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4

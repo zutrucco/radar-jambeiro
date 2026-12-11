@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Jambeiro</title>
+<meta name="claude:search" content="Site cívico independente com o raio-X dos eleitos de Jambeiro (SP): prefeito, vereadores, salários, presença nas sessões, pedidos feitos à Prefeitura e para onde vai o orçamento municipal. Busca por rua, bairro ou assunto. Parecido com portais de transparência e de monitoramento de câmaras municipais.">
+<style>
+/* Plano: tinta verde-escura, folha, âmbar de alerta. Layout: coluna única de leitura, seções em faixas, cartões só onde há comparação. */
+:root{--bg:#f5f5f5;--surf:#fff;--ink:#000;--mute:#666;--line:#ccc;--leaf:#000;--leaf-d:#000;--on:#fff;--amber:#444;--amber-bg:#eee;--dark:#000;--dark-ink:#fff;--bar:#000;--bar-bg:#e6e6e6;--warn:#000;
+--f-d:"Trebuchet MS","Century Gothic",Arial,sans-serif;--f-b:Arial,Helvetica,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--surf:#111;--ink:#fff;--mute:#aaa;--line:#444;--leaf:#fff;--leaf-d:#fff;--on:#000;--amber:#ccc;--amber-bg:#2a2a2a;--dark:#1a1a1a;--dark-ink:#fff;--bar:#fff;--bar-bg:#2a2a2a;--warn:#fff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--surf:#111;--ink:#fff;--mute:#aaa;--line:#444;--leaf:#fff;--leaf-d:#fff;--on:#000;--amber:#ccc;--amber-bg:#2a2a2a;--dark:#1a1a1a;--dark-ink:#fff;--bar:#fff;--bar-bg:#2a2a2a;--warn:#fff;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f-b);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--f-d);line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--leaf-d)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.brand{font:800 20px var(--f-d);text-decoration:none;color:var(--ink);display:flex;gap:8px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px var(--bar-bg)}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}
+nav a{white-space:nowrap;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--mute);font-weight:600;font-size:14px}
+nav a:hover{background:var(--bar-bg);color:var(--ink)}
+</style>
+<style>
+/* Layout: celular enxuto com abas embaixo; computador com menu lateral e colunas */
+.top{position:static;border:0;background:var(--surf);border-bottom:1px solid var(--line)}
+.top .wrap{padding-top:12px;padding-bottom:12px}
+.brand{letter-spacing:3px;text-transform:uppercase;font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--surf);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);gap:0;overflow:visible}
+nav a{text-align:center;border-radius:0;padding:14px 2px;font-size:12px;color:var(--ink)}
+body{padding-bottom:58px}
+@media(min-width:900px){
+ body{padding:0 0 0 230px}
+ .top{position:fixed;left:0;top:0;bottom:0;width:230px;background:#000;border:0;z-index:9}
+ .top .wrap{display:block;padding:26px 20px}
+ .brand{color:#fff;margin-bottom:26px}.dot{background:#fff;box-shadow:0 0 0 4px #444}
+ nav{position:static;display:flex;flex-direction:column;border:0;background:transparent;gap:2px}
+ nav a{text-align:left;padding:11px 12px;font-size:15px;border-radius:6px;color:#ccc}
+ nav a:hover{background:#222;color:#fff}
+ .wrap{max-width:1180px;padding:0 32px}
+ .people{grid-template-columns:repeat(3,1fr)}
+}
+.credit{border-top:1px solid var(--line);padding-top:14px;margin-top:14px;font-size:13px;line-height:1.6}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio"><span class="dot"></span>Radar Jambeiro</a>
+  <nav aria-label="Seções">
+    <a href="#inicio">Início</a><a href="#dinheiro">Dinheiro</a><a href="#eleitos">Eleitos</a><a href="#pedidos">Pedidos</a><a href="#sessoes">Sessões</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{padding:34px 0 10px}
+.hero h1{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:-.01em}
+.hero p.lead{max-width:60ch;color:var(--mute);font-size:18px;margin:12px 0 22px}
+.counter{background:var(--dark);color:var(--dark-ink);border-radius:18px;padding:22px 22px 18px}
+.counter small{display:block;color:#ccc;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+.counter .big{font:800 clamp(34px,8vw,64px)/1.1 var(--f-d);font-variant-numeric:tabular-nums;margin:6px 0}
+.counter .note{font-size:13px;color:#aaa}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.tile{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile b{display:block;font:800 30px var(--f-d);font-variant-numeric:tabular-nums}
+.tile span{color:var(--mute);font-size:14px}
+.stamp{font-size:13px;color:var(--mute)}
+</style>
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <h1>Raio-X de Jambeiro-SP</h1>
+  <p class="lead">Quem foi eleito, quanto custa, o que pediu e se compareceu. Tudo vem de leis, atas e documentos públicos da Prefeitura e da Câmara, sem opinião e sem partido.</p>
+  <div class="counter" role="group" aria-label="Contador de subsídios">
+    <small>Subsídio dos 9 vereadores em 2026</small>
+    <div class="big" id="cnt">R$ 0,00</div>
+    <div class="note" id="cntNote"></div>
+  </div>
+  <div class="tiles" id="tiles"></div>
+  <p class="stamp" id="stamp"></p>
+</div></section>
+</main>
+
+<style>
+.sec{padding:40px 0 8px}
+.sec h2{font-size:clamp(24px,4.5vw,34px);font-weight:800}
+.sec .sub{color:var(--mute);max-width:66ch;margin:8px 0 18px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surf);margin-bottom:14px}
+.seg button{border:0;background:transparent;color:var(--ink);padding:9px 14px;font:600 14px var(--f-b);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--leaf);color:var(--on)}
+.cols{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:860px){.cols{grid-template-columns:320px 1fr}}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:18px}
+.kpi{margin:0 0 14px}.kpi b{display:block;font:800 28px var(--f-d);font-variant-numeric:tabular-nums}.kpi span{color:var(--mute);font-size:14px}
+.row{display:grid;grid-template-columns:150px 1fr 92px;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr 70px;grid-template-areas:"n v" "b b"}.row .n{grid-area:n}.row .v{grid-area:v}.row .b{grid-area:b}}
+.row .b{height:12px;background:var(--bar-bg);border-radius:6px;overflow:hidden}
+.row .b i{display:block;height:100%;background:var(--bar);border-radius:6px}
+.row.hl .n{font-weight:700}.row.hl .b i{background:var(--amber)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.warnbox{background:var(--amber-bg);border-left:4px solid var(--amber);border-radius:8px;padding:10px 14px;font-size:14px;margin-top:14px}
+</style>
+<section class="sec" id="dinheiro"><div class="wrap">
+  <h2>Para onde vai o dinheiro</h2>
+  <p class="sub">Orçamento aprovado em lei para a Prefeitura e a Câmara. É o que está previsto gastar, não o que já foi pago.</p>
+  <div class="seg" role="group" aria-label="Ano do orçamento">
+    <button id="y26" aria-pressed="true">2026 (lei aprovada)</button><button id="y27" aria-pressed="false">2027 (projeto na Câmara)</button>
+  </div>
+  <div class="cols">
+    <div class="box" id="kpis"></div>
+    <div class="box"><div id="bars"></div></div>
+  </div>
+  <div class="warnbox" id="loaNote"></div>
+</div></section>
+
+<style>
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.card .head{display:flex;gap:12px;align-items:center}
+.av{width:46px;height:46px;border-radius:50%;background:var(--bar-bg);color:var(--leaf-d);display:grid;place-items:center;font:800 16px var(--f-d);flex:none}
+.card h3{font-size:18px}.card .pt{font-size:13px;color:var(--mute)}
+.stat{display:flex;justify-content:space-between;gap:8px;font-size:14px;border-top:1px solid var(--line);padding-top:8px}
+.stat b{font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;background:var(--bar-bg);font-size:12px;font-weight:700}
+.pill.w{background:var(--amber-bg);color:var(--amber)}
+.sorter{display:flex;gap:10px;align-items:center;margin:0 0 14px;flex-wrap:wrap;font-size:14px}
+select,input[type=search]{font:400 15px var(--f-b);padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink);max-width:100%}
+.linkbtn{background:none;border:0;padding:0;color:var(--leaf-d);font:600 14px var(--f-b);text-decoration:underline;cursor:pointer;text-align:left}
+.exec{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-bottom:18px}
+</style>
+<section class="sec" id="eleitos"><div class="wrap">
+  <h2>Os eleitos</h2>
+  <p class="sub">Prefeito, vice e os 9 vereadores do mandato 2025–2028. A presença vem da chamada registrada em cada ata. Sessão extraordinária costuma ser convocada em sequência, no mesmo dia, por isso a presença aparece separada.</p>
+  <div class="exec" id="exec"></div>
+  <div class="sorter"><label for="ord">Ordenar vereadores por</label>
+    <select id="ord"><option value="nome">Nome</option><option value="ind">Mais indicações</option><option value="req">Mais requerimentos</option><option value="ofi">Mais ofícios</option><option value="aus">Mais ausências em ordinárias</option></select></div>
+  <div class="people" id="people"></div>
+  <p class="stamp" style="margin-top:10px">* A ata da 4ª sessão extraordinária (13/03/2025) não registra a presença nem a ausência deste vereador; essa sessão não entra na conta dele.</p>
+</div></section>
+
+<style>
+.filters{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:12px}
+@media(min-width:760px){.filters{grid-template-columns:2fr 1fr 1fr 1fr}}
+.themes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{border:1px solid var(--line);background:var(--surf);color:var(--ink);border-radius:99px;padding:6px 12px;font:600 13px var(--f-b);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--leaf);color:var(--on);border-color:var(--leaf)}
+.chip em{font-style:normal;color:var(--mute);margin-left:4px}.chip[aria-pressed="true"] em{color:var(--on)}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.item .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--mute);margin-bottom:4px}
+.item p{margin:0;max-width:75ch}
+.count{font-size:14px;color:var(--mute);margin:0 0 10px}
+.more{margin-top:12px;border:1px solid var(--leaf);background:transparent;color:var(--leaf-d);font:700 15px var(--f-b);padding:10px 18px;border-radius:10px;cursor:pointer}
+</style>
+<section class="sec" id="pedidos"><div class="wrap">
+  <h2>O que pediram pelo seu bairro</h2>
+  <p class="sub">Três tipos de documento: sugestão ao Prefeito (indicação), pedido de informação ou providência (requerimento) e homenagem ou manifestação (moção). Digite uma rua, um bairro ou um assunto. Um pedido não é obra feita: indica que o vereador cobrou a Prefeitura.</p>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Rua, bairro ou assunto (ex.: Canaã, lâmpada, UBS)" aria-label="Buscar nos pedidos">
+    <select id="fk" aria-label="Tipo"><option value="">Todos os tipos</option><option value="ind">Sugestões ao Prefeito (indicações)</option><option value="req">Pedidos de informação (requerimentos)</option><option value="moc">Homenagens e manifestações (moções)</option></select>
+    <select id="fv" aria-label="Vereador"><option value="">Todos os vereadores</option></select>
+    <select id="fy" aria-label="Ano"><option value="">Todos os anos</option><option value="2025">2025</option><option value="2026">2026</option></select>
+  </div>
+  <div class="themes" id="themes" role="group" aria-label="Filtrar por tema"></div>
+  <p class="count" id="count"></p>
+  <div class="list" id="list"></div>
+  <button class="more" id="more" hidden>Mostrar mais</button>
+</div></section>
+
+<style>
+.tbl{width:100%;border-collapse:collapse;font-size:14px;background:var(--surf);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tbl th,.tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--bar-bg);font-weight:700;position:sticky;top:0}
+.scroll{max-height:520px;overflow:auto;border-radius:12px}
+.chk{display:flex;gap:8px;align-items:center;margin:0 0 12px;font-size:14px}
+</style>
+<section class="sec" id="sessoes"><div class="wrap">
+  <h2>Sessões da Câmara</h2>
+  <p class="sub">Cada linha é uma sessão com chamada registrada em ata. A ata nem sempre diz se a ausência foi justificada.</p>
+  <label class="chk"><input type="checkbox" id="onlyAus"> Mostrar só sessões com ausência</label>
+  <div class="scroll"><table class="tbl"><thead><tr><th>Data</th><th>Sessão</th><th>Ausentes</th><th>Ata</th></tr></thead><tbody id="sessBody"></tbody></table></div>
+</div></section>
+
+<style>
+.met{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.met .box h3{font-size:16px;margin-bottom:6px}.met .box p,.met .box li{font-size:14px;color:var(--mute);margin:0 0 6px}
+.met ul{padding-left:18px;margin:0}
+footer{padding:34px 0 60px;color:var(--mute);font-size:14px}
+</style>
+<section class="sec" id="metodo"><div class="wrap">
+  <h2>De onde vêm os números</h2>
+  <p class="sub">Projeto independente, sem vínculo com a Prefeitura, a Câmara ou partidos. Cada número abaixo tem uma fonte que você pode abrir.</p>
+  <div class="met">
+    <div class="box"><h3>Presença</h3><p>Lida da chamada de cada ata publicada pela Câmara. Sessões canceladas ou sem sessão ficam de fora. Seis atas eram imagens e foram lidas por reconhecimento de texto, com conferência manual das chamadas.</p></div>
+    <div class="box"><h3>Salários</h3><ul><li>Vereadores: Lei 2.221/2026 (R$ 3.068,22; presidente R$ 3.704,65).</li><li>Prefeito e vice: Lei 2.135/2024. A Lei 2.212/2025 alterou o artigo 1º sem mudar os valores.</li><li>Não inclui 13º, férias, encargos nem verbas de gabinete.</li></ul></div>
+    <div class="box"><h3>Orçamento</h3><p>LOA 2026 (Lei 2.210/2025) e projeto da LOA 2027 (PL 49/2026). As somas por função fecham com o total de cada documento. É valor previsto, não pago.</p></div>
+    <div class="box"><h3>Pedidos</h3><p>Texto lido dos PDFs publicados no site da Câmara. Os temas são classificados por palavras-chave e podem errar. Pedidos sem endereço no texto não aparecem na busca por rua.</p></div>
+    <div class="box"><h3>O que ainda não está aqui</h3><ul><li>Votos de cada vereador em cada projeto (as atas registram de forma livre, sem tabela).</li><li>Gasto realizado da Prefeitura (fica no portal de transparência dela).</li><li>Deputados, senadores, governador e presidente.</li></ul></div>
+    <div class="box"><h3>Achou um erro?</h3><p>Mande o link da ata, lei ou documento ao responsável pelo site. O robô de coleta roda de novo e corrige.</p></div>
+  </div>
+  <p style="margin-top:18px;font-size:14px">Fontes principais: <a href="https://camarajambeiro.sp.gov.br/">Câmara Municipal de Jambeiro</a> · <a href="https://www.jambeiro.sp.gov.br/">Prefeitura de Jambeiro</a> · <a href="https://www.ibge.gov.br/cidades-e-estados/sp/jambeiro.html">IBGE (Censo 2022: 6.397 habitantes)</a> · <a href="https://agazetarm.com.br/vice-prefeito-de-jambeiro-sp-renuncia-ao-cargo-apos-recomendacao-do-ministerio-publico-por-acumulo-de-funcoes/">A Gazeta RM (votos do prefeito e renúncia do vice)</a></p>
+</div></section>
+<footer><div class="wrap"><div id="foot"></div>
+<p class="credit"><b>Inspiração:</b> este projeto foi inspirado no <a href="https://radarptlandia.org/">Radar PTlândia</a> (radarptlandia.org), de Gabriel Damasceno (@eugabrieldamasceno), site cidadão de transparência sobre a Câmara de Hortolândia-SP. O Radar Jambeiro é independente, apartidário e tem código e dados próprios.</p></div></footer>
+
+<script>
+(function(){
+"use strict";
+var D,VMAP={},tema="",shown=40,filtered=[],yr=2026;
+var R=function(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"})};
+var R0=function(v){return "R$ "+Math.round(v).toLocaleString("pt-BR")};
+var N=function(v){return v.toLocaleString("pt-BR")};
+var DT=function(s){if(!s)return"";var p=s.split("-");return p[2]+"/"+p[1]+"/"+p[0]};
+var $=function(id){return document.getElementById(id)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+var norm=function(s){return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase()};
+var TIPO={ind:"Sugestão ao Prefeito (indicação)",req:"Pedido de informação ou providência (requerimento)",moc:"Homenagem ou manifestação (moção)"};
+
+fetch("dados.json").then(function(r){return r.json()}).then(function(d){D=d;D.vereadores.forEach(function(v){VMAP[v.id]=v});init()}).catch(function(){document.getElementById("inicio").insertAdjacentHTML("beforeend",'<div class="wrap"><p>Não foi possível carregar os dados. Recarregue a página.</p></div>')});
+
+function monthsSince(startISO){
+  var s=new Date(startISO+"T00:00:00-03:00"),n=new Date();
+  var m=(n.getFullYear()-s.getFullYear())*12+(n.getMonth()-s.getMonth());
+  var ref=new Date(s.getFullYear(),s.getMonth()+m,1);
+  var next=new Date(s.getFullYear(),s.getMonth()+m+1,1);
+  return m+(n-ref)/(next-ref);
+}
+function tick(){
+  var m=monthsSince(D.sub.ini);
+  $("cnt").textContent=R(m*D.sub.folha);
+}
+function stats(){
+  var ord=D.sessoes.filter(function(s){return s.t==="Ordinária"}),ext=D.sessoes.filter(function(s){return s.t!=="Ordinária"});
+  var c=D.contagem,np=D.props.length;
+  $("tiles").innerHTML=[
+    [N(np),"indicações, requerimentos e moções desde 2025"],
+    [N(c.ofi),"ofícios enviados pelos vereadores"],
+    [N(ord.length)+" + "+N(ext.length),"sessões ordinárias + extraordinárias com chamada"],
+    [R0(D.loa26.leg/D.pop),"custo da Câmara por habitante em 2026"]
+  ].map(function(t){return '<div class="tile"><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>'}).join("");
+}
+function init(){
+  $("cntNote").textContent="Estimativa proporcional desde 1º de janeiro de 2026: 8 vereadores a "+R(D.sub.v)+" e o presidente a "+R(D.sub.p)+" por mês (Lei 2.221/2026). Sem 13º, férias nem encargos.";
+  tick();setInterval(tick,1000);
+  stats();
+  $("stamp").textContent="Última coleta: "+DT(D.gerado)+". Documentos publicados até 10/12/2026.";
+  $("foot").textContent="Radar Jambeiro é um projeto independente de transparência. Não é site oficial. Dados coletados em "+DT(D.gerado)+".";
+  money();people();filters();render();sessions();
+}
+
+/* dinheiro */
+function money(){
+  var o=yr===2026?D.loa26:D.loa27,pop=D.pop;
+  var fs=Object.keys(o.f).map(function(k){return[k,o.f[k]]}).sort(function(a,b){return b[1]-a[1]});
+  var max=fs[0][1];
+  $("kpis").innerHTML=
+   '<p class="kpi"><b>'+R0(o.total)+'</b><span>orçamento total de '+yr+'</span></p>'+
+   '<p class="kpi"><b>'+R0(o.total/pop)+'</b><span>por habitante, por ano ('+N(pop)+' moradores, Censo 2022)</span></p>'+
+   '<p class="kpi"><b>'+R0(o.total/365)+'</b><span>por dia</span></p>'+
+   '<p class="kpi"><b>'+R0(o.leg)+'</b><span>para a Câmara ('+(100*o.leg/o.total).toFixed(1).replace(".",",")+'% do total)</span></p>';
+  $("bars").innerHTML='<p class="count" style="margin-top:0">A cada R$ 100 do orçamento de '+yr+':</p>'+fs.map(function(f){
+    var hl=f[0]==="Legislativa"?" hl":"";
+    return '<div class="row'+hl+'"><span class="n">'+esc(f[0])+'</span><span class="b"><i style="width:'+(100*f[1]/max).toFixed(1)+'%"></i></span><span class="v">R$ '+(100*f[1]/o.total).toFixed(2).replace(".",",")+'</span></div>'}).join("");
+  $("loaNote").textContent=yr===2026?"Lei Orçamentária 2026 (Lei 2.210/2025): Prefeitura R$ "+N(o.exec)+" e Câmara R$ "+N(o.leg)+". Valor previsto em lei, não o pago.":"Projeto da Lei Orçamentária 2027 (PL 49/2026), ainda em tramitação: Prefeitura R$ "+N(o.exec)+" e Câmara R$ "+N(o.leg)+". Pode mudar na votação.";
+  $("y26").setAttribute("aria-pressed",yr===2026);$("y27").setAttribute("aria-pressed",yr===2027);
+}
+$("y26").onclick=function(){yr=2026;money()};$("y27").onclick=function(){yr=2027;money()};
+
+/* eleitos */
+function initials(n){var p=n.replace(/^(Professora|Pastor|Néia|Nenê)\s+/i,"$1 ").split(" ").filter(Boolean);return(p[0][0]+(p[1]?p[1][0]:"")).toUpperCase()}
+function attendance(v){
+  var o={ordP:0,ordA:0,extP:0,extA:0};
+  D.sessoes.forEach(function(s){
+    if((s.nd||[]).indexOf(v.id)>=0)return;var ord=s.t==="Ordinária",a=s.aus.indexOf(v.id)>=0;
+    if(a){ord?o.ordA++:o.extA++}else{ord?o.ordP++:o.extP++}
+  });
+  return o;
+}
+function people(){
+  var e=D.exec,p=e.prefeito,v=e.vice,m=monthsSince(p.ini);
+  $("exec").innerHTML=
+   '<div class="card"><div class="head"><div class="av">AM</div><div><h3>'+esc(p.nome)+'</h3><div class="pt">Prefeito · '+esc(p.partido)+' · mandato '+esc(p.mandato)+'</div></div></div>'+
+   '<div class="stat"><span>Votos em 2024</span><b>'+N(p.votos)+' ('+String(p.pct).replace(".",",")+'%)</b></div>'+
+   '<div class="stat"><span>Subsídio mensal</span><b>'+R(p.sub)+'</b></div>'+
+   '<div class="stat"><span>Subsídio acumulado desde 01/2025 (estimativa)</span><b>'+R0(m*p.sub)+'</b></div></div>'+
+   '<div class="card"><div class="head"><div class="av">VC</div><div><h3>'+esc(v.nome)+'</h3><div class="pt">Vice-prefeito eleito · '+esc(v.partido)+'</div></div></div>'+
+   '<div class="stat"><span>Situação</span><b><span class="pill w">Renunciou em '+DT(v.renuncia)+'</span></b></div>'+
+   '<div class="stat"><span>Subsídio fixado em lei</span><b>'+R(v.sub)+'</b></div>'+
+   '<div class="stat"><span>Fonte</span><b><a href="https://agazetarm.com.br/vice-prefeito-de-jambeiro-sp-renuncia-ao-cargo-apos-recomendacao-do-ministerio-publico-por-acumulo-de-funcoes/">A Gazeta RM</a></b></div></div>';
+  renderPeople();
+}
+function renderPeople(){
+  var k=$("ord").value,vs=D.vereadores.slice();
+  vs.forEach(function(v){v._a=attendance(v)});
+  vs.sort(function(a,b){
+    if(k==="nome")return a.nome.localeCompare(b.nome,"pt-BR");
+    if(k==="aus")return b._a.ordA-a._a.ordA||a.nome.localeCompare(b.nome,"pt-BR");
+    return (b.props[k]||0)-(a.props[k]||0)});
+  var nOrd=D.sessoes.filter(function(s){return s.t==="Ordinária"}).length,nExt=D.sessoes.length-nOrd;
+  $("people").innerHTML=vs.map(function(v){
+    var a=v._a,pr=v.props,tot=a.ordP+a.ordA,tx=a.extP+a.extA;
+    return '<div class="card"><div class="head"><div class="av" aria-hidden="true">'+esc(initials(v.nome))+'</div><div><h3>'+esc(v.nome)+'</h3><div class="pt">'+esc(v.completo)+' · '+esc(v.partido)+'</div></div></div>'+
+    '<div class="stat"><span>Sessões ordinárias presentes</span><b>'+a.ordP+' de '+tot+'</b></div>'+
+    '<div class="stat"><span>Sessões extraordinárias presentes</span><b>'+a.extP+' de '+tx+(v.nd?' *':'')+'</b></div>'+
+    '<div class="stat"><span>Indicações · requerimentos · moções</span><b>'+(pr.ind||0)+' · '+(pr.req||0)+' · '+(pr.moc||0)+'</b></div>'+
+    '<div class="stat"><span>Ofícios · projetos</span><b>'+(pr.ofi||0)+' · '+(pr.proj||0)+'</b></div>'+
+    '<div class="stat"><span>Subsídio mensal</span><b>'+R(v.id==="nene"?D.sub.p:D.sub.v)+(v.id==="nene"?' (presidente)':'')+'</b></div>'+
+    '<button class="linkbtn" data-v="'+v.id+'">Ver os pedidos deste vereador</button></div>'}).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-v]"),function(b){b.onclick=function(){$("fv").value=b.getAttribute("data-v");shown=40;render();$("pedidos").scrollIntoView()}});
+}
+$("ord").onchange=renderPeople;
+
+/* pedidos */
+function filters(){
+  $("fv").insertAdjacentHTML("beforeend",D.vereadores.slice().sort(function(a,b){return a.nome.localeCompare(b.nome,"pt-BR")}).map(function(v){return '<option value="'+v.id+'">'+esc(v.nome)+'</option>'}).join(""));
+  var c={};D.props.forEach(function(p){c[p.tema]=(c[p.tema]||0)+1});
+  var ks=Object.keys(c).sort(function(a,b){return c[b]-c[a]});
+  $("themes").innerHTML=ks.map(function(k){return '<button class="chip" data-t="'+esc(k)+'" aria-pressed="false">'+esc(k)+'<em>'+c[k]+'</em></button>'}).join("");
+  Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){var t=b.getAttribute("data-t");tema=tema===t?"":t;Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(x){x.setAttribute("aria-pressed",x.getAttribute("data-t")===tema)});shown=40;render()}});
+  ["q","fk","fv","fy"].forEach(function(id){$(id).addEventListener(id==="q"?"input":"change",function(){shown=40;render()})});
+  $("more").onclick=function(){shown+=40;render()};
+}
+function render(){
+  var q=norm($("q").value.trim()),k=$("fk").value,v=$("fv").value,y=$("fy").value;
+  filtered=D.props.filter(function(p){
+    if(k&&p.k!==k)return false;if(v&&p.v!==v)return false;if(y){var my=p.t.match(/\/(20\d\d)/);if((my?my[1]:p.d.slice(0,4))!==y)return false}if(tema&&p.tema!==tema)return false;
+    if(q){var h=norm(p.a+" "+p.t+" "+(VMAP[p.v]?VMAP[p.v].nome:""));return q.split(/\s+/).every(function(w){return h.indexOf(w)>=0})}
+    return true});
+  $("count").textContent=N(filtered.length)+(filtered.length===1?" resultado":" resultados");
+  $("list").innerHTML=filtered.slice(0,shown).map(function(p){
+    var vv=VMAP[p.v];
+    return '<div class="item"><div class="meta"><span class="pill">'+TIPO[p.k]+'</span><span>'+DT(p.d)+'</span><span>'+esc(vv?vv.nome:"")+'</span><span>'+esc(p.tema)+'</span></div><p>'+esc(p.a||"Texto do pedido disponível no PDF original.")+'</p><p class="meta" style="margin:6px 0 0"><a href="'+esc(p.l)+'">'+esc(p.t)+'</a></p></div>'}).join("")||'<p>Nenhum pedido encontrado. Tente outra palavra.</p>';
+  $("more").hidden=filtered.length<=shown;
+}
+
+/* sessões */
+function sessions(){
+  var draw=function(){
+    var only=$("onlyAus").checked;
+    $("sessBody").innerHTML=D.sessoes.slice().reverse().filter(function(s){return !only||s.aus.length}).map(function(s){
+      return '<tr><td>'+DT(s.d)+'</td><td>'+s.n+'ª '+(s.t==="Ordinária"?"ordinária":"extraordinária")+'</td><td>'+(s.aus.length?s.aus.map(function(i){return esc(VMAP[i].nome)}).join(", "):"Todos presentes")+'</td><td><a href="'+esc(s.pdf||s.l)+'">Abrir ata</a></td></tr>'}).join("");
+  };
+  $("onlyAus").onchange=draw;draw();
+}
+})();
+</script>
+</body>
+</html>
