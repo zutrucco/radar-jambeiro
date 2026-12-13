@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Jacareí</title>
-<meta name="claude:search" content="Prévia de um site cívico independente com o raio-X dos eleitos de Jacareí (SP): prefeito, vereadores, subsídios, presença nas sessões, votos nominais e despesas de gabinete. Parecido com portais de transparência de câmaras municipais.">
 <style>
 /* Plano: tinta verde-escura, folha, âmbar de alerta. Layout: coluna única de leitura, seções em faixas, cartões só onde há comparação. */
 :root{--bg:#f5f5f5;--surf:#fff;--ink:#000;--mute:#666;--line:#ccc;--leaf:#000;--leaf-d:#000;--on:#fff;--amber:#444;--amber-bg:#eee;--dark:#000;--dark-ink:#fff;--bar:#000;--bar-bg:#e6e6e6;--warn:#000;
@@ -123,7 +122,7 @@ select,input[type=search]{font:400 15px var(--f-b);padding:9px 11px;border:1px s
 .met .box h3{font-size:16px;margin-bottom:6px}.met .box p,.met .box li{font-size:14px;color:var(--mute);margin:0 0 6px}
 .met ul{padding-left:18px;margin:0}
 footer{padding:34px 0 60px;color:var(--mute);font-size:14px}
-.av{overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;display:block}</style>
+.av{overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;display:block}.tile b{white-space:nowrap;overflow:hidden}.tile.money{grid-column:1/-1}.kpi b{white-space:nowrap}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,1fr)}.tile:nth-child(n+3){grid-column:1/-1}}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -238,10 +237,11 @@ function init(){
     [N(D.votacoes.length),"votações em que cada voto foi registrado (2026)"],
     [N(ind),"pedidos feitos pelos vereadores (indicações, moções, requerimentos) em 2026"],
     [N(ord.length)+" + "+N(ext),"sessões ordinárias + extraordinárias realizadas em 2026"],
-    [R0(13*v13),"custo por ano dos 13 vereadores (salário, 13º e férias)"],
-    [R0(13*v13+12*D.exec.prefeito.sub),"custo por ano do prefeito + 13 vereadores (só salário, 13º e férias)"],
-    [R0(totalDesp()),"gasto dos gabinetes em 13 meses (out/2025 a out/2026)"]
-  ].map(function(t){return '<div class="tile"><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>'}).join("");
+    [R(13*v13),"custo por ano dos 13 vereadores (salário, 13º e férias)"],
+    [R(13*v13+12*D.exec.prefeito.sub),"custo por ano do prefeito + 13 vereadores (só salário, 13º e férias)"],
+    [R(totalDesp()),"gasto dos gabinetes em 13 meses (out/2025 a out/2026)"]
+  ].map(function(t){return '<div class="tile'+(/^R\$/.test(t[0])?' money':'')+'"><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>'}).join("");
+  fit();
   $("stamp").textContent="Última coleta: "+DT(D.gerado)+". Documentos publicados até "+DT(D.ate)+".";
   $("foot").textContent="Radar Jacareí é um projeto independente de transparência. Não é site oficial. Dados coletados em "+DT(D.gerado)+".";
   money();people();votes();sessions();
@@ -251,9 +251,9 @@ function money(){
   ks.forEach(function(k){Object.keys(D.despesas[k]).forEach(function(m){var x=D.despesas[k][m];tm[m]=(tm[m]||0)+x.total;t+=x.total})});
   var ms=Object.keys(tm).sort(),mx=Math.max.apply(null,ms.map(function(m){return tm[m]}));
   $("kpis").innerHTML=
-   '<p class="kpi"><b>'+R0(totalDesp())+'</b><span>despesas de gabinete em '+ms.length+' meses (out/2025 a out/2026)</span></p>'+
-   '<p class="kpi"><b>'+R0(t/ms.length)+'</b><span>média por mês, para os vereadores em exercício</span></p>'+
-   '<p class="kpi"><b>'+R0(13*D.sub.folha/13)+'</b><span>subsídio mensal dos 13 vereadores (R$ 10.044,00 cada)</span></p>';
+   '<p class="kpi"><b>'+R(totalDesp())+'</b><span>despesas de gabinete em '+ms.length+' meses (out/2025 a out/2026)</span></p>'+
+   '<p class="kpi"><b>'+R(t/ms.length)+'</b><span>média por mês, para os vereadores em exercício</span></p>'+
+   '<p class="kpi"><b>'+R(13*D.sub.folha/13)+'</b><span>subsídio mensal dos 13 vereadores (R$ 10.044,00 cada)</span></p>';
   $("bars").innerHTML=ms.map(function(m){return '<div class="row"><span class="n">'+ML(m)+'</span><span class="b"><i style="width:'+(100*tm[m]/mx).toFixed(1)+'%"></i></span><span class="v">'+R0(tm[m])+'</span></div>'}).join("");
   $("loaNote").textContent="Despesas de gabinete seguem as Portarias 96/2015 e 57/2024 da Câmara. O que passa do limite é reembolsado pelo vereador. Não é salário. Em out/2025 a jan/2026 o vereador Hernani Barreto (Republicanos) ainda aparece no painel; a partir de fev/2026 entra Rogério Timóteo, também do Republicanos.";
   var rows=ks.map(function(k){var a={n:k==="hernani"?"Hernani Barreto (até jan/2026)":NM[k],tot:0,gas:0,imp:0,tel:0,mat:0,man:0,dia:0};
@@ -266,6 +266,8 @@ function attendance(v){
   D.sessoes.forEach(function(s){var ord=s.t==="Ordinária",a=s.aus.indexOf(v.id)>=0;if(a){ord?o.ordA++:o.extA++}else{ord?o.ordP++:o.extP++}});
   return o;
 }
+function fit(){document.querySelectorAll(".tile b,.kpi b").forEach(function(b){b.style.fontSize="";var fs=parseFloat(getComputedStyle(b).fontSize);while(b.scrollWidth>b.clientWidth+1&&fs>14){fs-=1;b.style.fontSize=fs+"px"}})}
+window.addEventListener("resize",fit);
 function people(){
   var p=D.exec.prefeito,v=D.exec.vice,m=monthsSince(p.ini);
   $("exec").innerHTML=
