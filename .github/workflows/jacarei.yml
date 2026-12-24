@@ -1,0 +1,44 @@
+name: Atualizar Radar Jacareí
+
+on:
+  schedule:
+    - cron: "47 6 * * 1"   # toda segunda às 03:47 (horário de Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/jacarei.py", ".github/workflows/jacarei.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ferramentas de leitura
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-por
+          pip install opencv-python-headless numpy
+
+      - name: Coletar e atualizar a página
+        run: python scripts/jacarei.py
+
+      - name: Publicar o que mudou
+        if: success() || failure()
+        run: |
+          git config user.name "radar-jambeiro-bot"
+          git config user.email "radar-jambeiro-bot@users.noreply.github.com"
+          git add jacarei/index.html
+          if git diff --cached --quiet; then echo "sem novidade"; else git commit -m "Jacareí: atualização automática dos dados"; git pull --rebase && git push; fi
