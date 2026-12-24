@@ -90,9 +90,11 @@ def pedidos_da_ata(texto):
             trecho = bloco[s.end():secoes[j + 1].start() if j + 1 < len(secoes) else len(bloco)]
             tipo = {"I": "ind", "M": "moc", "R": "req", "P": "info"}[s.group(1)[0]]
             if tipo == "ind":
-                n = len(re.findall(r"\b\d{1,5}\b", re.split(r"\.(?:\s|$)", trecho, maxsplit=1)[0]))
+                n = len(re.findall(r"\b\d{1,5}\b", re.split(r"\.(?!\s*\d{3,4}\b)(?:\s|$)", trecho, maxsplit=1)[0]))
             else:
-                n = len(re.findall(r"(?<![\d./º°])\b\d{3,4}\s*[-–—]\s", trecho))
+                # só conta "0123 - APROVADO", "0123 - MOÇÃO..." etc.; número de endereço ou ano não é item
+                depois = r"(?:MOCAO|REGISTRA|TAMBEM)" if tipo == "moc" else r"(?:APROVADO|REJEITADO|RETIRADO|PREJUDICADO|DEFERIDO|TAMBEM)"
+                n = len(re.findall(r"(?<![\d./º°])\b\d{3,4}\s*[-–—]\s*" + depois, trecho))
             saida[id_de(m.group(1))][tipo] += n
     return saida
 
@@ -227,7 +229,9 @@ def atualizar_votos(d):
     for x in novas:
         maioria = "SIM" if x["s"] >= x["n"] else "NAO"
         for v in d["vereadores"]:
-            voto = x["v"].get(v["id"], "AUS")
+            voto = x["v"].get(v["id"])
+            if voto is None:  # fora da lista: licenciado, com suplente na cadeira; não é falta
+                continue
             if voto == "NAOVOTA":
                 v["nv"] += 1
                 continue
